@@ -1,0 +1,5 @@
+Case,Variance,Risk,Return,Active stocks
+Original convex (Member 5),0.031302,0.176923,0.1,5
+Non-convex K<=3 (randomized),0.032524,0.180345,0.100604,3
+Non-convex K<=3 (exact),0.032486,0.18024,0.1,3
+Restored convex (Member 7),0.031302,0.176923,0.1,5
